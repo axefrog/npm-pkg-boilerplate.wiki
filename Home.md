@@ -6,3 +6,4 @@
 - [ ] Greenkeeper setup, and step-by-step walkthrough in readme
 - [ ] Version bump, push tags, release
 - [ ] Adopt commit naming conventions and automate changelog generation
+- [ ] Performance testing
